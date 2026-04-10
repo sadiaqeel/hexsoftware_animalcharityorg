@@ -1,0 +1,259 @@
+/* 1. Global Reset & Variables */
+:root {
+    --primary: #14b8a6;    /* Friendly Teal */
+    --accent: #fb7185;     /* Soft Coral */
+    --dark: #1f2937;       /* Deep Gray/Black */
+    --grey: #6b7280;       /* Muted Text */
+    --light: #f9fafb;      /* Section Background */
+    --white: #ffffff;
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif; /* Matches the friendly UI */
+    color: var(--dark);
+    line-height: 1.7;
+    scroll-behavior: smooth;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 2. Navigation Bar */
+.navbar {
+    padding: 15px 0;
+    background: var(--white);
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: var(--transition);
+}
+
+.nav-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* 3. Logo & Icon Styling */
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    gap: 10px;
+}
+
+.paw-icon {
+    color: var(--primary);
+    font-size: 32px !important;
+    transform: rotate(-15deg);
+    transition: var(--transition);
+}
+
+.logo-text {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.logo-text span {
+    color: var(--primary);
+}
+
+/* Logo Hover Effect */
+.logo-wrapper:hover .paw-icon {
+    transform: rotate(0deg) scale(1.1);
+}
+
+/* 4. Navigation Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 600;
+    font-size: 1rem;
+    transition: var(--transition);
+    position: relative;
+}
+
+/* Hover for Standard Links (Mission, Programs, Contact) */
+.nav-links a:not(.btn-donate):hover {
+    color: var(--primary);
+}
+
+/* Animated Underline for Standard Links */
+.nav-links a:not(.btn-donate)::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: var(--primary);
+    transition: var(--transition);
+}
+
+.nav-links a:not(.btn-donate):hover::after {
+    width: 100%;
+}
+
+/* 5. The Donate Button (Special Button) */
+.btn-donate {
+    background-color: var(--primary);
+    color: var(--white) !important;
+    padding: 10px 28px;
+    border-radius: 50px;
+    box-shadow: 0 4px 10px rgba(20, 184, 166, 0.2);
+}
+
+.btn-donate:hover {
+    background-color: var(--accent) !important; /* Changes to Coral */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(251, 113, 133, 0.3);
+}
+
+/* Hero */
+.hero {
+    padding: 100px 0;
+    background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)), 
+                url('https://images.unsplash.com/photo-1544568100-847a948585b9?q=80&w=1974') center/cover;
+    text-align: center;
+}
+
+.hero h1 { font-size: 3.5rem; line-height: 1.2; margin-bottom: 20px; color: var(--dark); }
+.hero h1 span { color: var(--primary); }
+.hero p { max-width: 600px; margin: 0 auto 30px; font-size: 1.1rem; color: var(--grey); }
+
+.btn-main {
+    background: var(--accent);
+    color: var(--white);
+    padding: 16px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    display: inline-block;
+    transition: var(--transition);
+    border: none;
+    cursor: pointer;
+}
+
+.btn-outline {
+    margin-left: 15px;
+    color: var(--dark);
+    text-decoration: none;
+    font-weight: 700;
+    border: 2px solid var(--dark);
+    padding: 13px 35px;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.btn-main:hover {
+    background: #e15b6f; /* Slightly darker coral */
+    transform: scale(1.05);
+}
+
+/* Section Styling */
+.section { padding: 80px 0; }
+.bg-light { background: var(--light); }
+.subtitle { color: var(--primary); font-weight: 700; text-transform: uppercase; letter-spacing: 1px; font-size: 0.9rem; }
+h2 { font-size: 2.5rem; margin: 10px 0 20px; }
+.center { text-align: center; }
+
+/* Cards */
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; }
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    transition: 0.3s;
+    text-align: center;
+}
+.card:hover { transform: translateY(-10px); box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+.icon { font-size: 3rem; margin-bottom: 15px; }
+
+/* Donation Card */
+.donate-card {
+    background: var(--dark);
+    color: white;
+    padding: 60px;
+    border-radius: 30px;
+    text-align: center;
+}
+.donation-options { display: flex; justify-content: center; gap: 15px; margin: 30px 0; flex-wrap: wrap; }
+.amt-btn {
+    padding: 10px 30px;
+    border: 2px solid rgba(255,255,255,0.2);
+    background: transparent;
+    color: white;
+    border-radius: 50px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.amt-btn.active, .amt-btn:hover { background: var(--primary); border-color: var(--primary); }
+.large { width: 100%; max-width: 300px; }
+
+/* 8. Contact Section Styles */
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 60px;
+    margin-top: 40px;
+}
+
+.contact-form {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.form-group { margin-bottom: 20px; }
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid var(--light);
+    border-radius: 12px;
+    font-family: inherit;
+    outline: none;
+    transition: var(--transition);
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    border-color: var(--primary);
+}
+
+/* 9. Footer */
+footer {
+    padding: 50px 0;
+    text-align: center;
+    background: #fff;
+    border-top: 1px solid #eee;
+}
+
+footer p { color: var(--grey); margin-bottom: 10px; }
+
+
+footer { padding: 40px 0; text-align: center; color: var(--grey); border-top: 1px solid #eee; }
+
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2.5rem; }
+    .nav-links { display: none; } /* Simplified for demo */
+}

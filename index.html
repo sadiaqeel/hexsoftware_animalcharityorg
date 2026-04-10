@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PawsHope | Animal Charity</title>
+    
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-flex">
+            <a href="#" class="logo-wrapper">
+                <span class="material-symbols-outlined paw-icon">pets</span>
+                <div class="logo-text">Paws<span>Hope</span></div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#mission">Mission</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#donate" class="btn-donate">Donate</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Giving Every Paw a <br><span>Helping Hand</span></h1>
+            <p>We are a community-funded rescue dedicated to rehabilitating abandoned animals and finding them the loving homes they deserve.</p>
+            <div class="hero-btns">
+                <a href="#donate" class="btn-main">Help Us Today</a>
+                <a href="#programs" class="btn-outline">Our Work</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="mission" class="section">
+        <div class="container small-container">
+            <span class="subtitle">Our Heartbeat</span>
+            <h2>We believe no animal should suffer</h2>
+            <p>Founded in 2010, PawsHope has rescued over 5,000 animals. Our mission is simple: Rescue, Rehabilitate, and Rehome. We provide 24/7 medical care and a safe haven for those with nowhere else to go.</p>
+        </div>
+    </section>
+
+    <section id="programs" class="section bg-light">
+        <div class="container">
+            <h2 class="center">Our Care Programs</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <div class="icon">🐕</div>
+                    <h3>Rescue Operations</h3>
+                    <p>Field teams working daily to save animals from dangerous environments.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🏥</div>
+                    <h3>Medical Rehab</h3>
+                    <p>On-site veterinary care for surgeries, vaccinations, and long-term recovery.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🏠</div>
+                    <h3>Forever Homes</h3>
+                    <p>A rigorous adoption process ensuring a perfect match for every pet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="donate" class="section">
+        <div class="container donate-card">
+            <h2>Support Our Mission</h2>
+            <p>Select an amount to help provide food and medicine.</p>
+            <div class="donation-options">
+                <button class="amt-btn" data-amt="10">$10</button>
+                <button class="amt-btn active" data-amt="25">$25</button>
+                <button class="amt-btn" data-amt="50">$50</button>
+                <button class="amt-btn" data-amt="100">$100</button>
+            </div>
+            <button class="btn-main large" id="donate-trigger">Donate Now</button>
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <span class="subtitle">Get In Touch</span>
+            <h2>We’d Love to Hear From You</h2>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h4>Visit Our Shelter</h4>
+                        <p>123 Rescue Lane, Animal City, AC 45678</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Email Us</h4>
+                        <p>hello@pawshope.org</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Call Us</h4>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="How can we help? (Adoption, Volunteering, etc.)" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-main">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 PawsHope Animal Charity. All donations are tax-deductible.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
